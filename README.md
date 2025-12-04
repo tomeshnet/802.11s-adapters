@@ -46,4 +46,4 @@ Run `sudo bash 80211s-test.sh` to get devics info for your hardware.
 
 If you have a board thats not listed please let us know. 
 
-If your looking at a board and its no listed check out [this list of wireless drivers](https://wireless.wiki.kernel.org/en/users/Drivers) for some direction (Mesh column is 80211s).
+If your looking at a board and its no listed check out [this list of wireless drivers](https://wireless.docs.kernel.org/en/latest/en/users/drivers.html) for some direction (Mesh column is 80211s).
