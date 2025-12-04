@@ -7,7 +7,7 @@ if [ "$EUID" -ne 0 ]
 fi
 
 #Install deps
-apt-get install lshw
+apt-get install iw lshw
 
 #Detetmines mesh point, sometimes is blank.
 echo '$ iw list'

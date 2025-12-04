@@ -38,12 +38,13 @@ Run `sudo bash 80211s-test.sh` to get devics info for your hardware.
 | [NetCore-NM392](netcore-nw392/netcore-nw392.md) | rtl8812AU | No | Not Working | 2.4/5ghz | AC Adapter, [Non Standard Driver](https://github.com/diederikdehaas/rtl8812AU), Adhoc not working |
 
 ## Untested Devices
-| Device                    | Driver       | 802.11s | AdHoc | Band | Notes      |
-| :------------------------ | :----------- | :------ | :-----| :----| :----------|
-| TP-Link AC600 T2U v2      | mt7650U | No | | 2.4/5Ghz| Non Mainline Drive |
+| Device                                       | Driver    | 802.11s | AdHoc | Band     | Notes              |
+| :------------------------------------------- | :-------- | :------ | :---- | :------- | :----------------- |
+| TP-Link AC600 T2U v2                         | mt7650U   | No      |       | 2.4/5Ghz | Non Mainline Drive |
+| DeLock USB 2.0 Dual Band WLAN Stick 300 Mb/s | rtl8192du | Yes     | Yes   | 2.4/5GHz |                    |
 
 ### Unlisted Boards
 
 If you have a board thats not listed please let us know. 
 
-If your looking at a board and its no listed check out [this list of wireless drivers](https://wireless.wiki.kernel.org/en/users/Drivers) for some direction (Mesh column is 80211s).
+If your looking at a board and its no listed check out [this list of wireless drivers](https://wireless.docs.kernel.org/en/latest/en/users/drivers.html) for some direction (Mesh column is 80211s).
